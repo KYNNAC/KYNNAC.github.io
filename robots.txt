@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kynnac.github.io/sitemap.xml
