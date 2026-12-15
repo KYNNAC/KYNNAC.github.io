@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Danilo Barbosa Siqueira — Systems &amp; Audio Engineer</title>
-  <meta name="description" content="Danilo Barbosa Siqueira — Systems Engineer focused on Audio Infrastructure, C++17, and Automation in Vancouver, Canada." />
+  <meta name="description" content="Danilo Barbosa Siqueira (KYNNAC) — Systems Engineer focused on AAA game engine audio infrastructure, C++17 tooling, and automation in Vancouver, Canada." />
   <link rel="canonical" href="https://kynnac.github.io/" />
   <!-- Paste Google Search Console verification meta tag here -->
 
@@ -13,7 +13,8 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Danilo Barbosa Siqueira",
-    "jobTitle": "Systems Engineer",
+    "alternateName": "KYNNAC",
+    "jobTitle": "Systems Engineer — Audio Infrastructure & Automation",
     "worksFor": {
       "@type": "Organization",
       "name": "Electronic Arts"
@@ -25,51 +26,177 @@
       "addressCountry": "CA"
     },
     "sameAs": [
-      "https://github.com/KYNNAC"
+      "https://github.com/KYNNAC",
+      "https://www.mobygames.com/person/1861111/danilo-siqueira/",
+      "https://music.youtube.com/channel/UCSuRwq36W1nZFqBSweECaqA"
     ]
   }
   </script>
   <style>
-    body {
-      background: #0d0d0d;
-      color: #e6e6e6;
-      font-family: system-ui, -apple-system, sans-serif;
-      max-width: 640px;
-      margin: 4rem auto;
-      padding: 0 1.25rem;
-      line-height: 1.6;
+    :root {
+      --bg: #0e0f11;
+      --surface: #16181c;
+      --border: #262930;
+      --text: #e6e8ec;
+      --muted: #9aa0ab;
+      --accent: #7cc4fa;
     }
-    h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
-    .subtitle { color: #9a9a9a; margin-top: 0; }
-    h2 { font-size: 1.1rem; margin-top: 2rem; border-bottom: 1px solid #262626; padding-bottom: 0.3rem; }
-    a { color: #6cb6ff; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .pt { color: #b0b0b0; font-size: 0.95rem; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 680px;
+      margin: 3.5rem auto;
+      padding: 0 1.25rem;
+      line-height: 1.65;
+    }
+    header {
+      margin-bottom: 2rem;
+    }
+    h1 {
+      font-size: 1.75rem;
+      margin: 0 0 0.25rem 0;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      color: var(--accent);
+      font-weight: 500;
+      margin: 0 0 0.25rem 0;
+    }
+    .location {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin: 0;
+    }
+    h2 {
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-top: 2.25rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+    }
+    .bio-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.1rem 1.25rem;
+      margin: 1.25rem 0;
+    }
+    .bio-card p {
+      margin: 0 0 0.75rem 0;
+    }
+    .bio-card p:last-child {
+      margin-bottom: 0;
+    }
+    .pt {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    ul {
+      padding-left: 1.2rem;
+      margin: 0.75rem 0;
+    }
+    li {
+      margin-bottom: 0.6rem;
+    }
+    .credits-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.5rem;
+      margin-top: 0.75rem;
+    }
+    .credit-row {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.65rem 0.9rem;
+      font-size: 0.93rem;
+    }
+    .credit-year {
+      color: var(--accent);
+      font-weight: 600;
+      margin-right: 0.4rem;
+    }
+    .credit-role {
+      color: var(--muted);
+      font-size: 0.85rem;
+      display: block;
+      margin-top: 0.15rem;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
   </style>
 </head>
 <body>
   <header>
     <h1>Danilo Barbosa Siqueira</h1>
-    <p class="subtitle">Systems Engineer — Audio Infrastructure &amp; Automation | Vancouver, BC</p>
+    <p class="subtitle">Systems Engineer — Audio Infrastructure &amp; Automation</p>
+    <p class="location">Vancouver, British Columbia, Canada</p>
   </header>
 
   <main>
-    <p>
-      Systems and audio engineer working on AAA game engine audio infrastructure, tooling, and automated verification pipelines in Vancouver, Canada.
-    </p>
-    <p class="pt">
-      <em>Engenheiro de Sistemas e Áudio atuando em infraestrutura de áudio para motores de jogos, ferramentas C++ e automação em Vancouver, Canadá.</em>
-    </p>
+    <section class="bio-card">
+      <p>
+        I work on AAA game engine audio infrastructure, C++ tooling, and automated verification pipelines at Electronic Arts in Vancouver. Originally from Brazil, my path moved from experimental sound art, studio production, and technical game audio under the moniker <strong>KYNNAC</strong> into systems architecture and real-time audio software engineering.
+      </p>
+      <p class="pt">
+        <em>Brasileiro radicado em Vancouver, atuo na engenharia de infraestrutura de áudio, ferramentas C++ e automação de verificação para motores de jogos AAA na Electronic Arts. Minha trajetória evoluiu da produção sonora experimental e áudio técnico para jogos (sob o codinome <strong>KYNNAC</strong>) para a arquitetura de sistemas e software de áudio em tempo real.</em>
+      </p>
+    </section>
 
-    <h2>Selected Open-Source Work</h2>
+    <h2>Selected Open-Source Engineering</h2>
     <ul>
       <li>
-        <a href="https://github.com/KYNNAC/sonusflow">SonusFlow</a> — Real-time C++17 / Qt 6 desktop audio multitool featuring a decoupled audio thread and subtractive 3-band biquad filtering.
+        <a href="https://github.com/KYNNAC/sonusflow">SonusFlow</a> — Real-time C++17 / Qt 6 desktop audio multitool built with a decoupled low-latency audio thread and subtractive 3-band biquad filtering.
       </li>
       <li>
-        <a href="https://github.com/KYNNAC">GitHub Profile (@KYNNAC)</a> — Systems architecture, C++, and Linux tooling repositories.
+        <a href="https://github.com/KYNNAC">GitHub (@KYNNAC)</a> — Systems architecture, C++, Linux audio workflows, and automation utilities.
+      </li>
+    </ul>
+
+    <h2>Shipped AAA Game Credits</h2>
+    <p class="pt">
+      Engine audio quality design, Frostbite audio pipeline integration, and technical audio credits (<a href="https://www.mobygames.com/person/1861111/danilo-siqueira/">verified MobyGames record</a>):
+    </p>
+    <div class="credits-grid">
+      <div class="credit-row">
+        <span class="credit-year">2026</span> <strong>UFC 6</strong> · <strong>FC 27</strong> · <strong>NHL 27</strong> · <strong>Madden NFL 27</strong> · <strong>College Football 27</strong>
+        <span class="credit-role">Frostbite Audio Systems &amp; Quality Design — Electronic Arts</span>
+      </div>
+      <div class="credit-row">
+        <span class="credit-year">2025</span> <strong>Battlefield 6</strong> · <strong>Battlefield: REDSEC</strong> · <strong>skate.</strong> · <strong>FC 26</strong> · <strong>Madden NFL 26</strong> · <strong>College Football 26</strong>
+        <span class="credit-role">Frostbite Audio Integration &amp; Quality Design — Electronic Arts / Motive / EA Orlando</span>
+      </div>
+      <div class="credit-row">
+        <span class="credit-year">2024</span> <strong>EA Sports FC 25</strong>
+        <span class="credit-role">Audio Artist (Speech &amp; Technical Audio) — Electronic Arts</span>
+      </div>
+    </div>
+
+    <h2>Sonic &amp; Discography Archive</h2>
+    <ul>
+      <li>
+        <a href="https://music.youtube.com/channel/UCSuRwq36W1nZFqBSweECaqA">KYNNAC on YouTube Music</a> — Independent studio releases, experimental sound design, and drone compositions produced prior to transitioning full-time into systems engineering.
       </li>
     </ul>
   </main>
+
+  <footer>
+    Danilo Barbosa Siqueira · Vancouver, BC · <a href="https://github.com/KYNNAC">GitHub</a> · <a href="https://www.mobygames.com/person/1861111/danilo-siqueira/">MobyGames</a>
+  </footer>
 </body>
 </html>
